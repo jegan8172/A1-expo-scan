@@ -1,0 +1,26 @@
+name: a1_expo_leads
+description: Expo lead capture app - scan visiting cards and QR codes.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.3.3
+  mobile_scanner: ^6.0.2
+  google_mlkit_text_recognition: ^0.14.0
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.1
+  google_fonts: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
