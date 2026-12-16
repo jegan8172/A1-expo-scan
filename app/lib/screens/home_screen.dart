@@ -196,7 +196,7 @@ class _FloatingNavBar extends StatelessWidget {
             height: 68,
             padding: const EdgeInsets.all(7),
             decoration: BoxDecoration(
-              gradient: const LinearGradient(colors: [Color(0xFF0B1E57), Brand.navy], begin: Alignment.topCenter, end: Alignment.bottomCenter),
+              gradient: const LinearGradient(colors: [Color(0xFF2E1014), Brand.navy], begin: Alignment.topCenter, end: Alignment.bottomCenter),
               borderRadius: BorderRadius.circular(26),
               border: Border.all(color: Colors.white.withValues(alpha: 0.08)),
               boxShadow: [BoxShadow(color: Brand.navy.withValues(alpha: 0.30), blurRadius: 18, offset: const Offset(0, 8))],

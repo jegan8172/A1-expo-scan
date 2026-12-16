@@ -345,7 +345,7 @@ class _LeadCard extends StatelessWidget {
           const SizedBox(height: 12),
           Wrap(spacing: 6, runSpacing: 6, children: [
             if (l.rating != null) _Tag(l.rating!.toUpperCase(), color, filled: true, icon: _ratingIcon(l.rating!)),
-            if (l.industry != null) _Tag(l.industry!, const Color(0xFF0E7490)),
+            if (l.industry != null) _Tag(l.industry!, const Color(0xFF374151)),
             if (l.expoName != null) _Tag(l.expoName!, Brand.primary, icon: Icons.storefront_rounded),
           ]),
         ],

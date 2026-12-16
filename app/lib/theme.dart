@@ -4,14 +4,14 @@ import 'widgets/fx.dart';
 
 /// Brand colours – change these to match the client's logo.
 class Brand {
-  static const navy = Color(0xFF081A4B); // deepest shade, used in hero areas
-  static const primary = Color(0xFF1D4ED8); // royal blue
-  static const accent = Color(0xFF06B6D4); // cyan
+  static const navy = Color(0xFF17090B); // near-black with a red tint (logo black), used in hero areas
+  static const primary = Color(0xFFC8161F); // A1 Blowers logo red
+  static const accent = Color(0xFFFF6A3D); // warm coral, makes the red gradient glow
   static const gold = Color(0xFFF5B942); // small premium highlights
-  static const ink = Color(0xFF0B1630); // main text
-  static const muted = Color(0xFF6B7690); // secondary text
-  static const line = Color(0xFFE7EBF3);
-  static const bg = Color(0xFFF4F6FB);
+  static const ink = Color(0xFF1A1A1A); // main text
+  static const muted = Color(0xFF6F6A6B); // secondary text
+  static const line = Color(0xFFEFE8E8);
+  static const bg = Color(0xFFF8F5F5);
   static const hot = Color(0xFFEF4444);
   static const warm = Color(0xFFF59E0B);
   static const cold = Color(0xFF3B82F6);
@@ -25,14 +25,14 @@ class Brand {
 
   /// Deep gradient for headers and hero cards.
   static const hero = LinearGradient(
-    colors: [navy, Color(0xFF12348F), primary],
+    colors: [navy, Color(0xFF5A0A12), primary],
     stops: [0, 0.55, 1],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
 
   // One light shadow only: several large blurred shadows are what made scrolling feel slow.
-  static List<BoxShadow> shadow([Color c = const Color(0xFF1B2A55)]) => [
+  static List<BoxShadow> shadow([Color c = const Color(0xFF2A1215)]) => [
         BoxShadow(color: c.withValues(alpha: 0.07), blurRadius: 16, offset: const Offset(0, 6)),
       ];
 
@@ -112,7 +112,7 @@ ThemeData buildTheme() {
       color: Colors.white,
       surfaceTintColor: Colors.transparent,
       elevation: 8,
-      shadowColor: const Color(0x331B2A55),
+      shadowColor: const Color(0x332A1215),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
     ),
     navigationRailTheme: NavigationRailThemeData(
@@ -228,7 +228,7 @@ class HeroPanel extends StatelessWidget {
           child: Stack(children: [
             if (animated) const Positioned.fill(child: AuroraBackground()) else ...[
               const Positioned(top: -70, right: -50, child: _Glow(size: 220, color: Brand.accent, alpha: 0.35)),
-              const Positioned(bottom: -90, left: -60, child: _Glow(size: 240, color: Color(0xFF6366F1), alpha: 0.30)),
+              const Positioned(bottom: -90, left: -60, child: _Glow(size: 240, color: Color(0xFF8E0E1C), alpha: 0.30)),
             ],
             Padding(padding: padding, child: child),
           ]),

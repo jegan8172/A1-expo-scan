@@ -169,18 +169,17 @@ class _CaptureScreenState extends State<CaptureScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                  height: 44,
+                  padding: const EdgeInsets.all(3),
                   decoration: BoxDecoration(
-                    color: Colors.white.withValues(alpha: 0.12),
-                    borderRadius: BorderRadius.circular(30),
-                    border: Border.all(color: Colors.white.withValues(alpha: 0.18)),
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(14),
+                    boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.25), blurRadius: 12, offset: const Offset(0, 4))],
                   ),
-                  child: Row(mainAxisSize: MainAxisSize.min, children: [
-                    const Icon(Icons.auto_awesome_rounded, size: 14, color: Brand.gold),
-                    const SizedBox(width: 6),
-                    Text('A1 EXPO LEADS',
-                        style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontSize: 11, fontWeight: FontWeight.w800, letterSpacing: 1.4)),
-                  ]),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(11),
+                    child: Image.asset('assets/logo.png', fit: BoxFit.contain),
+                  ),
                 ),
                 const Spacer(),
                 if (!wide && widget.accountMenu != null) widget.accountMenu!,
@@ -269,7 +268,7 @@ class _CaptureScreenState extends State<CaptureScreen> {
                     icon: Icons.qr_code_scanner_rounded,
                     title: 'Scan QR',
                     subtitle: 'Contact QR code',
-                    colors: const [Color(0xFF1E3A8A), Color(0xFF2563EB)],
+                    colors: const [Color(0xFF8A0C18), Color(0xFFD7262E)],
                     onTap: _scanQr,
                   ),
                 ),
@@ -279,7 +278,7 @@ class _CaptureScreenState extends State<CaptureScreen> {
                     icon: Icons.badge_rounded,
                     title: _reading ? 'Reading…' : 'Scan card',
                     subtitle: kIsWeb ? 'Mobile app only' : 'Visiting card',
-                    colors: const [Color(0xFF0E7490), Color(0xFF06B6D4)],
+                    colors: const [Color(0xFF151515), Color(0xFF454545)],
                     loading: _reading,
                     onTap: _reading ? null : () => _scanCard(ImageSource.camera),
                   ),

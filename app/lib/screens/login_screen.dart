@@ -50,19 +50,21 @@ class _LoginScreenState extends State<LoginScreen> {
                   child: FadeSlideIn(offsetY: 30, child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Center(
                       child: Container(
-                        width: 84,
-                        height: 84,
+                        width: 260,
+                        padding: const EdgeInsets.all(6),
                         decoration: BoxDecoration(
-                          gradient: Brand.gradient,
-                          borderRadius: BorderRadius.circular(26),
-                          border: Border.all(color: Colors.white.withValues(alpha: 0.35), width: 1.5),
-                          boxShadow: [BoxShadow(color: Brand.accent.withValues(alpha: 0.45), blurRadius: 30, offset: const Offset(0, 10))],
+                          color: Colors.white,
+                          borderRadius: BorderRadius.circular(22),
+                          boxShadow: [BoxShadow(color: Brand.primary.withValues(alpha: 0.45), blurRadius: 30, offset: const Offset(0, 10))],
                         ),
-                        child: const Icon(Icons.qr_code_scanner_rounded, color: Colors.white, size: 42),
+                        child: ClipRRect(
+                          borderRadius: BorderRadius.circular(16),
+                          child: Image.asset('assets/logo.png', fit: BoxFit.contain),
+                        ),
                       ),
                     ),
-                    const SizedBox(height: 20),
-                    const Text('A1 Expo Leads',
+                    const SizedBox(height: 24),
+                    const Text('Expo Leads',
                         textAlign: TextAlign.center,
                         style: TextStyle(color: Colors.white, fontSize: 30, fontWeight: FontWeight.w800, letterSpacing: -0.6)),
                     const SizedBox(height: 6),

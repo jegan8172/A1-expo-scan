@@ -45,10 +45,10 @@ class _AuroraPainter extends CustomPainter {
 
   static const _blobs = [
     // color, radius factor, x center, y center, x amp, y amp, speed, phase
-    (Color(0xFF06B6D4), 0.75, 0.85, 0.10, 0.18, 0.12, 1.0, 0.0),
-    (Color(0xFF6366F1), 0.85, 0.10, 0.95, 0.20, 0.10, 1.0, 2.1),
-    (Color(0xFF3B82F6), 0.60, 0.45, 0.45, 0.25, 0.20, 2.0, 4.2),
-    (Color(0xFFA855F7), 0.45, 0.95, 0.85, 0.12, 0.15, 1.0, 1.3),
+    (Color(0xFFFF6A3D), 0.75, 0.85, 0.10, 0.18, 0.12, 1.0, 0.0),
+    (Color(0xFF8E0E1C), 0.85, 0.10, 0.95, 0.20, 0.10, 1.0, 2.1),
+    (Color(0xFFE53935), 0.60, 0.45, 0.45, 0.25, 0.20, 2.0, 4.2),
+    (Color(0xFFFFB347), 0.45, 0.95, 0.85, 0.12, 0.15, 1.0, 1.3),
   ];
 
   static final _starPts = List.generate(22, (i) {
@@ -103,7 +103,7 @@ class _SoftPainter extends CustomPainter {
           ..shader = RadialGradient(colors: [col.withValues(alpha: alpha), col.withValues(alpha: 0)])
               .createShader(Rect.fromCircle(center: c, radius: r)));
     blob(Offset(size.width * 1.0, 0), size.width * 0.9, Brand.accent, 0.16);
-    blob(Offset(0, size.height * 0.55), size.width * 0.8, const Color(0xFF6366F1), 0.10);
+    blob(Offset(0, size.height * 0.55), size.width * 0.8, const Color(0xFFFF6A3D), 0.08);
     blob(Offset(size.width, size.height), size.width * 0.8, Brand.primary, 0.10);
     // subtle dot grid
     final dot = Paint()..color = Brand.primary.withValues(alpha: 0.045);
